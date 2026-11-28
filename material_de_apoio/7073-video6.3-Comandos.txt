@@ -1,0 +1,27 @@
+
+db.crud_revisao.insertOne({
+  _id: "crud_001",
+  nome: "Perfil de laboratório",
+  status: "rascunho",
+  interesses: ["dados"],
+  criado_em: new Date()
+})
+
+db.crud_revisao.findOne({ _id: "crud_001" })
+
+db.crud_revisao.updateOne(
+  { _id: "crud_001" },
+  {
+    $set: { status: "publicado" },
+    $addToSet: { interesses: "mongodb" }
+  }
+)
+
+db.crud_revisao.findOne({ _id: "crud_001" })
+
+db.crud_revisao.deleteOne({ _id: "crud_001" })
+
+db.crud_revisao.countDocuments({})
+
+db.crud_revisao.drop()
+

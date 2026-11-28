@@ -1,0 +1,18 @@
+
+{ "_id": "usr_00002" }
+
+db.usuarios.updateOne(
+  { _id: "usr_00002" },
+  { $unset: { "perfil.bio": "" } }
+)
+
+db.usuarios.updateOne(
+  { _id: "usr_00002" },
+  { $inc: { "metricas.visualizacoes_perfil": 1 } }
+)
+
+db.usuarios.findOne(
+  { _id: "usr_00002" },
+  { nome: 1, "perfil.bio": 1, "metricas.visualizacoes_perfil": 1 }
+)
+

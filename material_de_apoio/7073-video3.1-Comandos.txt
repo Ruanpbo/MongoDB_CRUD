@@ -1,0 +1,26 @@
+
+
+mongosh "mongodb+srv://<endereco-do-cluster>/" --apiVersion 1 --username trilha_user
+
+show dbs
+
+use trilha_mongodb_social
+
+db
+
+trilha_mongodb_social
+
+show dbs
+
+db.createCollection("usuarios")
+
+{ ok: 1 }
+
+show collections
+
+usuarios
+
+show dbs
+
+db.getCollectionInfos()
+

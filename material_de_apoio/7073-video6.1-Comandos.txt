@@ -1,0 +1,15 @@
+
+db.usuarios.insertOne({
+  _id: "usr_teste_delete_one",
+  nome: "Usuário temporário",
+  email: "temporario.deleteone@midiasocial.dev",
+  status: "teste",
+  criado_em: new Date()
+})
+
+db.usuarios.findOne({ _id: "usr_teste_delete_one" })
+
+db.usuarios.deleteOne({ _id: "usr_teste_delete_one" })
+
+db.usuarios.findOne({ _id: "usr_teste_delete_one" })
+

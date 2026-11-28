@@ -1,0 +1,31 @@
+use trilha_mongodb_social
+
+db.usuarios.find(
+  {},
+  { nome: 1, plano: 1 }
+)
+
+db.usuarios.find(
+  {},
+  { _id: 0, nome: 1, plano: 1 }
+)
+
+db.usuarios.find(
+  { status: "ativo" },
+  {
+    _id: 0,
+    nome: 1,
+    status: 1,
+    "perfil.cidade": 1
+  }
+)
+
+db.usuarios.find(
+  { plano: "creator" },
+  {
+    _id: 0,
+    nome: 1,
+    plano: 1,
+    "perfil.interesses": 1
+  }
+)

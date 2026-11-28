@@ -1,0 +1,24 @@
+
+{
+  "_id": "usr_00001",
+  "nome": "Camila Santos",
+  "seguidores": 1200,
+  "verificado": true,
+  "desativado_em": null,
+  "perfil": {
+    "nome_exibicao": "Camila",
+    "cidade": "Recife",
+    "estado": "PE"
+  },
+  "interesses": [
+    "dados",
+    "tecnologia",
+    "carreira"
+  ],
+  "criado_em": {
+    "$date": "2026-01-01T12:00:00Z"
+  }
+}
+
+nome: "Camila Santos"
+

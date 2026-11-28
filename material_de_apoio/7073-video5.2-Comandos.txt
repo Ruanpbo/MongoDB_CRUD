@@ -1,0 +1,21 @@
+
+{ "status": "ativo", "configuracoes.notificacoes.push": false }
+
+db.usuarios.updateMany(
+  {
+    status: "ativo",
+    "configuracoes.notificacoes.push": false
+  },
+  {
+    $set: {
+      "configuracoes.notificacoes.push": true
+    }
+  }
+)
+
+db.usuarios.find(
+  { status: "ativo" },
+  { _id: 1, nome: 1, "configuracoes.notificacoes.push": 1 }
+)
+
+

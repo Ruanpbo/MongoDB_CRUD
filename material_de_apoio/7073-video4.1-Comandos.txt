@@ -1,0 +1,13 @@
+use trilha_mongodb_social
+
+db.getName()
+
+db.usuarios.find({})
+
+db.usuarios.countDocuments({})
+
+5
+
+db.usuarios.find()
+
+db.usuarios.find({}).sort({ _id: 1 })

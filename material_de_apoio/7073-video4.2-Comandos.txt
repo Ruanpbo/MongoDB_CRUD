@@ -1,0 +1,34 @@
+
+use trilha_mongodb_social
+
+db.usuarios.find({})
+
+db.usuarios.find({ status: "ativo" })
+
+db.usuarios.countDocuments({ status: "ativo" })
+
+4
+
+db.usuarios.find({ plano: "creator" })
+
+db.usuarios.countDocuments({ plano: "creator" })
+
+2
+
+db.usuarios.find({
+  status: "ativo",
+  plano: "creator"
+})
+
+db.usuarios.countDocuments({
+  status: "ativo",
+  plano: "creator"
+})
+
+1
+
+db.usuarios.find({
+  email: "usuario004@midiasocial.dev"
+})
+
+db.usuarios.find({ plano: "Creator" })

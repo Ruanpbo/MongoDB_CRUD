@@ -1,0 +1,32 @@
+
+use trilha_mongodb_social
+
+db.usuarios.find({
+  "perfil.cidade": "Salvador"
+})
+
+db.usuarios.countDocuments({
+  "perfil.cidade": "Salvador"
+})
+
+2
+
+db.usuarios.find({
+  "perfil.estado": "PE"
+})
+
+db.usuarios.find({
+  "perfil.interesses": "dados"
+})
+
+db.usuarios.countDocuments({
+  "perfil.interesses": "dados"
+})
+
+2
+
+db.usuarios.find({
+  "perfil.cidade": "Salvador",
+  "perfil.interesses": "saúde"
+})
+

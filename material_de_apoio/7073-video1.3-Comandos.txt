@@ -1,0 +1,33 @@
+
+Table usuarios {
+  id varchar [pk]
+  nome varchar
+  email varchar
+}
+
+Table perfis {
+  usuario_id varchar [pk, ref: - usuarios.id]
+  cidade varchar
+  estado char(2)
+}
+
+Table interesses {
+  id int [pk]
+  usuario_id varchar [ref: > usuarios.id]
+  interesse varchar
+}
+
+{
+  "_id": "usr_00001",
+  "nome": "Camila Santos",
+  "email": "usuario001@midiasocial.dev",
+  "perfil": {
+    "cidade": "Recife",
+    "estado": "PE"
+  },
+  "interesses": [
+    "dados",
+    "tecnologia",
+    "carreira"
+  ]
+}

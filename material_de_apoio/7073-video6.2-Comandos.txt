@@ -1,0 +1,19 @@
+
+db.usuarios_teste_remocao.insertMany([
+  { _id: "tmp_01", nome: "Teste 1", status: "teste" },
+  { _id: "tmp_02", nome: "Teste 2", status: "teste" },
+  { _id: "tmp_03", nome: "Teste 3", status: "teste" },
+  { _id: "tmp_04", nome: "Registro preservado", status: "preservar" }
+])
+
+db.usuarios_teste_remocao.find({ status: "teste" })
+
+db.usuarios_teste_remocao.countDocuments({ status: "teste" })
+
+db.usuarios_teste_remocao.deleteMany({ status: "teste" })
+
+db.usuarios_teste_remocao.find()
+
+db.usuarios_teste_remocao.drop()
+
+

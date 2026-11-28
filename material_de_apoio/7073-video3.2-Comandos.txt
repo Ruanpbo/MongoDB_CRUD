@@ -1,0 +1,27 @@
+
+use trilha_mongodb_social
+
+db
+
+trilha_mongodb_social
+
+db.usuarios.insertOne({
+  _id: "usr_00001",
+  nome: "Camila Santos",
+  email: "usuario001@midiasocial.dev",
+  status: "ativo",
+  plano: "free",
+  criado_em: ISODate("2026-01-01T12:00:00Z"),
+  perfil: {
+    nome_exibicao: "Camila Santos",
+    bio: "Compartilho ideias sobre dados e tecnologia.",
+    cidade: "Recife",
+    estado: "PE",
+    interesses: ["dados", "tecnologia", "carreira"]
+  }
+})
+
+{
+  acknowledged: true,
+  insertedId: "usr_00001"
+}

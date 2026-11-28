@@ -1,0 +1,30 @@
+
+{
+  "_id": "post_00001",
+  "autor_id": "usr_00001",
+  "tipo": "texto",
+  "conteudo": {
+    "texto": "Primeiro post da trilha MongoDB"
+  },
+  "tags": ["mongodb", "dados"],
+  "publicado": true
+}
+
+{
+  "_id": "post_00002",
+  "autor_id": "usr_00002",
+  "tipo": "video",
+  "conteudo": {
+    "texto": "Resumo do encontro da comunidade",
+    "video": {
+      "url": "https://midiasocial.dev/videos/encontro.mp4",
+      "duracao_segundos": 42
+    }
+  },
+  "localizacao": {
+    "cidade": "Recife",
+    "estado": "PE"
+  },
+  "tags": ["comunidade", "mongodb"],
+  "publicado": true
+}

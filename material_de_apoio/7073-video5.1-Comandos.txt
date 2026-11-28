@@ -1,0 +1,16 @@
+[
+
+{ "_id": "usr_00001" }
+
+db.usuarios.updateOne(
+  { _id: "usr_00001" },
+  {
+    $set: {
+      plano: "plus",
+      "perfil.bio": "Compartilho ideias sobre dados, tecnologia e MongoDB."
+    }
+  }
+)
+
+{ "_id": "usr_00001" }
+
